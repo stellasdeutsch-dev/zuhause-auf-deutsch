@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#C4623D">
+<title>Дом по-немецки — лексика и Wechselpräpositionen</title>
+<meta name="description" content="Тема «Дом» в немецком: 114 слов с иконками и озвучкой, интерактивная комната с предлогами Wo?/Wohin?, пары stehen–stellen, zu Hause / nach Hause, диалог просмотра квартиры и тренажёр. A1–A2.">
+<meta property="og:title" content="Дом по-немецки">
+<meta property="og:description" content="Интерактивная комната с Wechselpräpositionen, 114 слов с озвучкой, тренажёр.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css?v=1">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="spk" viewBox="0 0 24 24"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4z"/></symbol>
+</svg>
+
+<div class="progress"><i id="progress"></i></div>
+
+<!-- ═══════ HERO ═══════ -->
+<header class="hero" id="top">
+  <div class="glow glow--1"></div>
+  <div class="glow glow--2"></div>
+
+  <div class="wrap">
+    <div class="topbar">
+      <span class="crumbs">урок 03 · лексика · A1–A2</span>
+      <button class="lamp" id="lamp" aria-label="Переключить вечерний свет"><i>🕯️</i><span id="lampTxt">вечер</span></button>
+    </div>
+
+    <h1 class="hero__title">ДОМ<br><em>по-немецки</em></h1>
+
+    <p class="hero__sub">
+      <b>114 слов</b> с иконками и озвучкой, интерактивная комната с предлогами,
+      пары <i>stehen — stellen</i> и диалог просмотра квартиры.
+    </p>
+
+    <a href="#raum" class="btn">Войти в комнату</a>
+
+    <div class="mug">
+      <div class="mug__steam"><i></i><i></i><i></i></div>
+      <div class="mug__body">☕</div>
+      <div class="mug__cap">Устраивайтесь поудобнее</div>
+    </div>
+
+    <div class="stats">
+      <div><b data-count="114">0</b><span>слов и фраз</span></div>
+      <div><b data-count="9">0</b><span>предлогов</span></div>
+      <div><b data-count="4">0</b><span>пары глаголов</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════ МАРШРУТ ═══════ -->
+<section class="sec sec--warm">
+  <div class="wrap">
+    <h2 class="st"><span class="st__m">Что внутри</span><span class="st__s">пять шагов темы</span></h2>
+    <div class="route" id="route"></div>
+  </div>
+</section>
+
+<!-- ═══════ КОМНАТА ═══════ -->
+<section class="sec" id="raum">
+  <div class="wrap">
+    <h2 class="st"><span class="st__m">Комната</span><span class="st__s">где кошка и куда кошка</span></h2>
+    <p class="lead">
+      Девять немецких предлогов умеют работать с двумя падежами. Выбор зависит не от предлога,
+      а от вопроса: <b>Wo?</b> — где, состояние, <b>Dativ</b>. <b>Wohin?</b> — куда, движение, <b>Akkusativ</b>.
+      Переключите режим и потыкайте по местам в комнате.
+    </p>
+
+    <div class="room">
+      <div class="room__mode">
+        <button class="mode on" data-mode="wo"><b>Wo?</b><span>где · Dativ</span></button>
+        <button class="mode" data-mode="wohin"><b>Wohin?</b><span>куда · Akkusativ</span></button>
+      </div>
+
+      <div class="room__stage">
+        <svg viewBox="0 0 460 290" class="scene">
+          <defs>
+            <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="var(--wallA)"/><stop offset="1" stop-color="var(--wallB)"/>
+            </linearGradient>
+            <radialGradient id="lampGlow"><stop offset="0" stop-color="var(--glowC)" stop-opacity=".85"/><stop offset="1" stop-color="var(--glowC)" stop-opacity="0"/></radialGradient>
+          </defs>
+
+          <rect width="460" height="290" fill="url(#wall)"/>
+          <rect y="236" width="460" height="54" fill="var(--floor)"/>
+          <g stroke="var(--floorLine)" stroke-width="1.4" opacity=".55">
+            <line x1="0" y1="252" x2="460" y2="252"/><line x1="0" y1="268" x2="460" y2="268"/>
+            <line x1="70" y1="236" x2="62" y2="290"/><line x1="200" y1="236" x2="196" y2="290"/>
+            <line x1="330" y1="236" x2="336" y2="290"/>
+          </g>
+
+          <!-- окно -->
+          <g id="oFenster">
+            <rect x="104" y="54" width="74" height="96" rx="6" fill="var(--win)" stroke="var(--frame)" stroke-width="5"/>
+            <line x1="141" y1="54" x2="141" y2="150" stroke="var(--frame)" stroke-width="4"/>
+            <line x1="104" y1="102" x2="178" y2="102" stroke="var(--frame)" stroke-width="4"/>
+            <circle class="moon" cx="160" cy="76" r="9" fill="#FBE9C0"/>
+            <path d="M96 48h12v112h-12z" fill="var(--curtain)"/>
+            <path d="M174 48h12v112h-12z" fill="var(--curtain)"/>
+          </g>
+
+          <!-- полка -->
+          <g id="oRegal">
+            <rect x="298" y="44" width="98" height="108" rx="5" fill="var(--woodD)"/>
+            <rect x="304" y="50" width="86" height="96" rx="3" fill="var(--woodL)"/>
+            <rect x="304" y="84" width="86" height="6" fill="var(--woodD)"/>
+            <rect x="304" y="118" width="86" height="6" fill="var(--woodD)"/>
+            <g>
+              <rect x="310" y="60" width="7" height="24" fill="var(--terra)"/>
+              <rect x="319" y="56" width="6" height="28" fill="var(--amber)"/>
+              <rect x="327" y="62" width="8" height="22" fill="var(--sage)"/>
+              <rect x="337" y="58" width="6" height="26" fill="var(--terra)"/>
+              <rect x="358" y="126" width="7" height="22" fill="var(--sage)"/>
+              <rect x="367" y="122" width="6" height="26" fill="var(--terra)"/>
+              <rect x="375" y="128" width="8" height="20" fill="var(--amber)"/>
+            </g>
+          </g>
+
+          <!-- картина -->
+          <rect x="214" y="60" width="60" height="46" rx="4" fill="var(--woodD)"/>
+          <rect x="219" y="65" width="50" height="36" rx="2" fill="var(--sage)" opacity=".55"/>
+
+          <!-- лампа -->
+          <g id="oLampe">
+            <circle class="lampglow" cx="62" cy="116" r="62" fill="url(#lampGlow)"/>
+            <rect x="59" y="120" width="6" height="116" fill="var(--woodD)"/>
+            <ellipse cx="62" cy="236" rx="24" ry="6" fill="var(--woodD)"/>
+            <path d="M40 120l8-32h28l8 32z" fill="var(--amber)"/>
+          </g>
+
+          <!-- ковёр -->
+          <ellipse id="oTeppich" cx="212" cy="258" rx="102" ry="24" fill="var(--rug)"/>
+          <ellipse cx="212" cy="258" rx="76" ry="16" fill="none" stroke="var(--rugLine)" stroke-width="3"/>
+
+          <!-- диван -->
+          <g id="oSofa">
+            <rect x="146" y="160" width="124" height="46" rx="14" fill="var(--sofaD)"/>
+            <rect x="146" y="188" width="124" height="42" rx="12" fill="var(--sofa)"/>
+            <rect x="140" y="180" width="20" height="50" rx="10" fill="var(--sofaD)"/>
+            <rect x="256" y="180" width="20" height="50" rx="10" fill="var(--sofaD)"/>
+            <rect x="166" y="222" width="10" height="14" rx="3" fill="var(--woodD)"/>
+            <rect x="240" y="222" width="10" height="14" rx="3" fill="var(--woodD)"/>
+            <rect x="176" y="168" width="26" height="24" rx="7" fill="var(--amber)" transform="rotate(-8 189 180)"/>
+          </g>
+
+          <!-- столик -->
+          <g id="oTisch">
+            <rect x="272" y="200" width="70" height="8" rx="4" fill="var(--woodD)"/>
+            <rect x="278" y="208" width="6" height="28" fill="var(--woodD)"/>
+            <rect x="330" y="208" width="6" height="28" fill="var(--woodD)"/>
+            <circle cx="300" cy="194" r="6" fill="var(--sage)"/>
+          </g>
+
+          <!-- кресло -->
+          <g id="oSessel">
+            <rect x="360" y="168" width="62" height="42" rx="13" fill="var(--chairD)"/>
+            <rect x="360" y="192" width="62" height="38" rx="11" fill="var(--chair)"/>
+            <rect x="354" y="186" width="16" height="44" rx="8" fill="var(--chairD)"/>
+            <rect x="412" y="186" width="16" height="44" rx="8" fill="var(--chairD)"/>
+            <rect x="372" y="224" width="9" height="12" rx="3" fill="var(--woodD)"/>
+            <rect x="402" y="224" width="9" height="12" rx="3" fill="var(--woodD)"/>
+          </g>
+
+          <!-- растение на стеллаже -->
+          <g>
+            <ellipse cx="332" cy="24" rx="7" ry="14" fill="var(--sage)" transform="rotate(-30 332 24)"/>
+            <ellipse cx="348" cy="22" rx="7" ry="14" fill="var(--sage)" transform="rotate(30 348 22)"/>
+            <ellipse cx="340" cy="16" rx="6" ry="15" fill="var(--sage)"/>
+            <path d="M330 30h20l-3 14h-14z" fill="var(--terra)"/>
+          </g>
+
+          <!-- кошка -->
+          <g id="cat" class="cat">
+            <g class="cat__in">
+              <ellipse cx="0" cy="-9" rx="17" ry="9" fill="var(--cat)"/>
+              <path class="cat__tail" d="M15 -12c10-2 13-10 8-16" stroke="var(--cat)" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <circle cx="-13" cy="-16" r="9" fill="var(--cat)"/>
+              <path d="M-20 -22l-2-8 8 4z" fill="var(--cat)"/>
+              <path d="M-8 -23l3-8 4 7z" fill="var(--cat)"/>
+              <path d="M-17 -17q2 2 4 0M-11 -17q2 2 4 0" stroke="var(--catLine)" stroke-width="1.4" fill="none" stroke-linecap="round"/>
+              <circle cx="-13" cy="-13" r="1.4" fill="var(--catLine)"/>
+            </g>
+          </g>
+
+          <!-- передний план кресла: чтобы «hinter dem Sessel» читалось буквально -->
+          <g id="sesselFront">
+            <rect x="360" y="192" width="62" height="38" rx="11" fill="var(--chair)"/>
+            <rect x="354" y="186" width="16" height="44" rx="8" fill="var(--chairD)"/>
+            <rect x="412" y="186" width="16" height="44" rx="8" fill="var(--chairD)"/>
+            <rect x="372" y="224" width="9" height="12" rx="3" fill="var(--woodD)"/>
+            <rect x="402" y="224" width="9" height="12" rx="3" fill="var(--woodD)"/>
+          </g>
+        </svg>
+      </div>
+
+      <div class="room__spots" id="spots"></div>
+
+      <div class="room__out">
+        <div class="room__case" id="rCase">Dativ</div>
+        <div class="room__de" id="rDe">—</div>
+        <div class="room__ru" id="rRu">Выберите место в комнате</div>
+        <button class="spk spk--big" id="rSpk" aria-label="Произнести"><svg viewBox="0 0 24 24"><use href="#spk"/></svg><span>Произнести</span></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ ПРЕДЛОГИ ═══════ -->
+<section class="sec sec--warm" id="prep">
+  <div class="wrap">
+    <h2 class="st"><span class="st__m">Девять предлогов</span><span class="st__s">Wechselpräpositionen</span></h2>
+    <p class="lead">Только эти девять умеют переключать падеж. Остальные предлоги закреплены за одним падежом навсегда.</p>
+    <div class="preps" id="preps"></div>
+
+    <h3 class="st3">Слияния, без которых не говорят</h3>
+    <div class="merges" id="merges"></div>
+
+    <div class="note">
+      <b>Как определить падеж за две секунды</b>
+      <p>Задайте вопрос к предложной группе. Спрашивается <i>wo?</i> — предмет уже там, ничего не движется → <b>Dativ</b>.
+      Спрашивается <i>wohin?</i> — есть перемещение к цели → <b>Akkusativ</b>.<br>
+      Ловушка: движение <u>внутри</u> места — это всё ещё Dativ. <code>Ich laufe im Zimmer.</code> — бегаю по комнате, не выхожу из неё.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ ПАРЫ ГЛАГОЛОВ ═══════ -->
+<section class="sec" id="paare">
+  <div class="wrap">
+    <h2 class="st"><span class="st__m">Пары глаголов</span><span class="st__s">состояние и действие</span></h2>
+    <p class="lead">
+      В русском мы обходимся одним «поставить — стоит». В немецком это разные глаголы, и они жёстко
+      привязаны к падежу: левый всегда с <b>Dativ</b>, правый — с <b>Akkusativ</b>.
+    </p>
+    <div class="pairs" id="pairs"></div>
+  </div>
+</section>
+
+<!-- ═══════ ДВЕ ЛОВУШКИ ═══════ -->
+<section class="sec sec--warm">
+  <div class="wrap">
+    <h2 class="st"><span class="st__m">Две ловушки темы</span><span class="st__s">их проходят все</span></h2>
+
+    <div class="traps">
+      <div class="trap">
+        <div class="trap__ic">🏡</div>
+        <b>zu Hause / nach Hause</b>
+        <div class="trap__pair">
+          <div><code>Ich bin <u>zu Hause</u>.</code><small>Я дома. Состояние — где.</small></div>
+          <div><code>Ich gehe <u>nach Hause</u>.</code><small>Я иду домой. Направление — куда.</small></div>
+        </div>
+        <p>Та же логика Wo/Wohin, только в застывшей форме. Артикля нет, менять там нечего — просто запомнить два выражения.</p>
+        <button class="spk" data-say="Ich bin zu Hause. Ich gehe nach Hause." aria-label="Произнести"><svg viewBox="0 0 24 24"><use href="#spk"/></svg></button>
+      </div>
+
+      <div class="trap">
+        <div class="trap__ic">🔢</div>
+        <b>der erste Stock ≠ первый этаж</b>
+        <div class="trap__pair">
+          <div><code>das Erdgeschoss</code><small>первый этаж (наш)</small></div>
+          <div><code>der erste Stock</code><small>второй этаж (наш)</small></div>
+        </div>
+        <p>Счёт этажей начинается над землёй. Если в объявлении написано <i>3. Stock</i> — это наш четвёртый, и обычно без лифта.</p>
+        <button class="spk" data-say="Ich wohne im dritten Stock." aria-label="Произнести"><svg viewBox="0 0 24 24"><use href="#spk"/></svg></button>
+      </div>
+
+      <div class="trap">
+        <div class="trap__ic">📦</div>
+        <b>es gibt + Akkusativ</b>
+        <div class="trap__pair">
+          <div><code>Es gibt <u>einen</u> Balkon.</code><small>Есть балкон. der → einen</small></div>
+          <div><code>Es gibt <u>ein</u> Bad.</code><small>Есть ванная. das → ein</small></div>
+        </div>
+        <p>Оборот <i>es gibt</i> всегда управляет винительным падежом, независимо от смысла. Самая частая фраза при описании жилья.</p>
+        <button class="spk" data-say="Es gibt einen Balkon und ein Bad." aria-label="Произнести"><svg viewBox="0 0 24 24"><use href="#spk"/></svg></button>
+      </div>
+
+      <div class="trap">
+        <div class="trap__ic">🌬️</div>
+        <b>lüften — не «открыть окно»</b>
+        <div class="trap__pair">
+          <div><code>Ich lüfte das Zimmer.</code><small>Я проветриваю комнату.</small></div>
+          <div><code>Stoßlüften</code><small>проветривание нараспашку, 5 минут</small></div>
+        </div>
+        <p>Отдельный глагол для того, что в русском описывают словосочетанием. В договорах аренды это бывает прописано как обязанность.</p>
+        <button class="spk" data-say="Man muss dreimal am Tag lüften." aria-label="Произнести"><svg viewBox="0 0 24 24"><use href="#spk"/></svg></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ СЛОВАРЬ ═══════ -->
+<section class="sec" id="slova">
+  <div class="wrap">
+    <h2 class="st"><span class="st__m">Словарь</span><span class="st__s">114 слов и фраз с иконками</span></h2>
+    <p class="lead">Нажмите на карточку — она перевернётся и покажет пример. Нажмите на динамик — произнесёт.</p>
+
+    <div class="tools">
+      <label class="search">
+        <svg viewBox="0 0 24 24"><path d="M10 2a8 8 0 1 0 4.9 14.32l5.39 5.39 1.42-1.42-5.39-5.39A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
+        <input type="search" id="search" placeholder="Найти слово — по-немецки или по-русски" autocomplete="off">
+      </label>
+      <div class="cats" id="cats"></div>
+      <div class="arts" id="arts">
+        <button data-art="all" class="on">все</button>
+        <button data-art="der">der</button>
+        <button data-art="die">die</button>
+        <button data-art="das">das</button>
+      </div>
+    </div>
+
+    <div class="count" id="count"></div>
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>Ничего не нашлось. Попробуйте другое слово.</div>
+  </div>
+</section>
+
+<!-- ═══════ ДИАЛОГ ═══════ -->
+<section class="sec sec--warm" id="dialog">
+  <div class="wrap">
+    <h2 class="st"><span class="st__m">Просмотр квартиры</span><span class="st__s">Wohnungsbesichtigung</span></h2>
+    <p class="lead">Десять реплик, которых хватит на реальный просмотр: площадь, этаж, балкон, аренда. Нажмите на реплику — услышите.</p>
+    <div class="chat" id="chat"></div>
+    <button class="btn btn--ghost" id="playAll">▶ Проиграть целиком</button>
+  </div>
+</section>
+
+<!-- ═══════ ТЕСТ ═══════ -->
+<section class="sec" id="test">
+  <div class="wrap">
+    <h2 class="st"><span class="st__m">Проверка</span><span class="st__s">10 вопросов</span></h2>
+    <div class="quiz" id="quiz">
+      <div class="quiz__bar"><i id="qFill"></i></div>
+      <div class="quiz__n" id="qNum">1 / 10</div>
+      <div class="quiz__q" id="qQ">—</div>
+      <div class="quiz__o" id="qOpts"></div>
+      <div class="quiz__h" id="qHint"></div>
+    </div>
+    <div class="result" id="result" hidden>
+      <div class="result__n"><b id="qScore">0</b><span>/ 10</span></div>
+      <div class="result__t" id="qText"></div>
+      <button class="btn" id="qAgain">Пройти заново</button>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════ ФИНАЛ ═══════ -->
+<footer class="fin">
+  <div class="glow glow--3"></div>
+  <div class="wrap">
+    <div class="fin__ic">🕯️</div>
+    <h2 class="fin__t">die <em>Gemütlichkeit</em></h2>
+    <p class="fin__p">
+      Слово, которое не переводится одним русским словом. Это не «уют» как убранство, а состояние:
+      тепло, тишина, плед, никто никуда не спешит. Немцы строят вокруг него быт —
+      и если вы скажете хозяину квартиры <i>bei euch ist es sehr gemütlich</i>, это будет лучший комплимент из возможных.
+    </p>
+    <a href="#slova" class="btn">Повторить слова</a>
+    <div class="fin__foot">Немецкий A1–A2 · тема «Wohnen» · озвучка работает в Safari и Chrome</div>
+  </div>
+</footer>
+
+<nav class="nav">
+  <a href="#raum"><i>🐈</i>Комната</a>
+  <a href="#prep"><i>🧭</i>Предлоги</a>
+  <a href="#slova" class="nav__main"><i>114</i>Слова</a>
+  <a href="#dialog"><i>💬</i>Диалог</a>
+  <a href="#test"><i>✓</i>Тест</a>
+</nav>
+
+<div class="toast" id="toast"></div>
+
+<script src="assets/js/data.js?v=1"></script>
+<script src="assets/js/app.js?v=1"></script>
+</body>
+</html>
