@@ -17,7 +17,7 @@ const VOCAB = [
   { cat:'wohnung', art:'das', w:'Haus',        pl:'die Häuser',      ru:'дом',                 ic:'🏠', ex:['Wir wohnen in einem alten Haus.','Мы живём в старом доме.'] },
   { cat:'wohnung', art:'die', w:'Wohnung',     pl:'die Wohnungen',   ru:'квартира',            ic:'🏢', ex:['Die Wohnung ist hell und ruhig.','Квартира светлая и тихая.'] },
   { cat:'wohnung', art:'das', w:'Zimmer',      pl:'die Zimmer',      ru:'комната',             ic:'🚪', ex:['Die Wohnung hat drei Zimmer.','В квартире три комнаты.'] },
-  { cat:'wohnung', art:'die', w:'WG',          pl:'die WGs',         ru:'совместная квартира', ic:'👥', ex:['Ich wohne in einer WG mit zwei Freunden.','Я живу в коммуналке с двумя друзьями.'] },
+  { cat:'wohnung', art:'die', w:'WG',          pl:'die WGs',         ru:'совместная квартира', ic:'👥', ex:['Ich wohne in einer WG mit zwei Freunden.','Я снимаю квартиру вместе с двумя друзьями.'] },
   { cat:'wohnung', art:'der', w:'Altbau',      pl:'die Altbauten',   ru:'старый фонд',         ic:'🏛️', ex:['Im Altbau sind die Decken hoch.','В старом фонде высокие потолки.'] },
   { cat:'wohnung', art:'der', w:'Neubau',      pl:'die Neubauten',   ru:'новостройка',         ic:'🏗️', ex:['Der Neubau ist teurer, aber wärmer.','Новостройка дороже, но теплее.'] },
   { cat:'wohnung', art:'das', w:'Erdgeschoss', pl:'—',               ru:'первый этаж',         ic:'⬇️', ex:['Wir wohnen im Erdgeschoss.','Мы живём на первом этаже.'] },
