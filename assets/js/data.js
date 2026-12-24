@@ -229,7 +229,7 @@ const QUIZ = [
   { q:'Ich gehe ___ Küche.', opts:['in der','in die','im'], a:1,
     hint:'gehen = движение → Akkusativ. die Küche → in die Küche.' },
   { q:'___ Wohnung', opts:['der','die','das'], a:1,
-    hint:'die Wohnung. Все существительные на -ung — женского рода, без исключений.' },
+    hint:'die Wohnung. Все существительные с суффиксом -ung — женского рода, без исключений.' },
   { q:'Я дома:', opts:['Ich bin nach Hause.','Ich bin zu Hause.','Ich bin im Hause.'], a:1,
     hint:'zu Hause — состояние (я дома). nach Hause — направление (домой).' },
   { q:'«Есть балкон» —', opts:['Es gibt ein Balkon.','Es gibt einen Balkon.','Es ist ein Balkon.'], a:1,

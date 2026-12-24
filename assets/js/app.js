@@ -56,7 +56,7 @@ const ROUTE = [
   ['Девять предлогов', 'in, an, auf, unter, über, vor, hinter, neben, zwischen — только они переключают падеж. Плюс слияния im, ins, am, ans.'],
   ['Пары глаголов', 'stehen — stellen, liegen — legen, hängen — hängen, sitzen — setzen. Левый всегда Dativ, правый всегда Akkusativ.'],
   ['Четыре ловушки', 'zu Hause и nach Hause, немецкий счёт этажей, оборот es gibt и глагол lüften, которого в русском просто нет.'],
-  ['Лексика и речь', '122 слова по семи сферам, диалог просмотра квартиры на десять реплик и тренажёр на десять вопросов.']
+  ['Лексика и речь', '114 слов в восьми группах, диалог просмотра квартиры на десять реплик и тренажёр на десять вопросов.']
 ];
 document.getElementById('route').innerHTML = ROUTE.map(([t, d], i) => `
   <div class="rstep rv" style="--i:${i}"><div class="rstep__n">${i + 1}</div><div><b>${t}</b><p>${d}</p></div></div>`).join('');
