@@ -9,9 +9,7 @@
 <meta property="og:title" content="Дом по-немецки">
 <meta property="og:description" content="Интерактивная комната с Wechselpräpositionen, 114 слов с озвучкой, тренажёр.">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Nunito:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="assets/fonts/fonts.css" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css?v=1">
 <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏡</text></svg>">
 <style data-polish>
@@ -141,6 +139,41 @@ main p,p,b,h2,h3{hyphens:manual;-webkit-hyphens:manual}
   .traps{display:block;columns:2;column-gap:14px}.trap{break-inside:avoid;margin-bottom:14px}.quiz,.result{max-width:720px}.fin{padding-bottom:120px}
 }
 @media (hover:hover){.prep:hover,.merge:hover,.pair__side:hover,.quiz__o button:hover,.cats button:hover,.arts button:hover{border-color:var(--terra)}.pair__side,.merge,.quiz__o button{transition:border-color .2s,transform .2s}.pair__side{border:2px solid transparent}}
+/* ==== edges ==== */
+/* every grid may shrink, no card is wider than the page */
+.pairs,.route,.traps{grid-template-columns:minmax(0,1fr)}
+.pairs>*,.route>*,.cats>*,.arts>*,.preps>*,.merges>*,.cards>*{min-width:0}
+.preps{grid-template-columns:repeat(3,minmax(0,1fr))}.cats{grid-template-columns:repeat(3,minmax(0,1fr))}
+.prep span{overflow-wrap:normal}
+/* vocabulary cards: long nouns in one piece, the speaker does not cover the plural */
+.card{container-type:inline-size}
+.card__w{overflow-wrap:normal;hyphens:none;-webkit-hyphens:none}
+@media (max-width:639px){
+  .card:not(.card--wide){min-height:216px}
+  .card:not(.card--wide) .face{padding:12px 10px}
+  .card:not(.card--wide) .card__w{font-size:clamp(14.5px,calc((100cqi - 22px)/7.6),19.5px)}
+  .card:not(.card--wide) .face:not(.face--b) .spk{top:10px;right:8px;bottom:auto}
+  .card:not(.card--wide) .card__pl{padding-right:0}
+  .card:not(.card--wide) .card__ex{font-size:clamp(13.5px,calc((100cqi - 20px)/9.8),16px);overflow-wrap:normal}
+}
+@media (max-width:374px){
+  .pair{padding:14px 12px}.pair__vs{font-size:22px;gap:7px}.pair__top{gap:10px}
+  .prep{padding-inline:2px}.prep span{font-size:13px;letter-spacing:-.02em}
+  .cats{gap:6px}.cats button{padding-inline:5px;font-size:13px;gap:4px}
+}
+@media (min-width:640px){.cats{grid-template-columns:repeat(5,minmax(0,1fr))}.pairs,.route,.traps{grid-template-columns:repeat(2,minmax(0,1fr))}.route>:last-child:nth-child(odd){grid-column:1/-1}}
+@media (min-width:640px) and (max-width:1023px){.pair__row{grid-template-columns:minmax(0,1fr)}}
+/* tablet: the window stands beside the title, not above it */
+@media (min-width:700px) and (max-width:899px){
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) 42vw;column-gap:34px;align-items:start}.topbar,.stats{grid-column:1/-1}
+  .win{grid-column:2;grid-row:2/6;margin:0 0 20px}.win__v{height:390px;border-radius:200px 200px 0 0;border:9px solid var(--plank);border-bottom:0}
+  .win::after{top:390px;left:-12px;right:-12px}.mug{top:332px;left:32px}.mug__cap{display:none}
+  .hero__title{margin-top:26px;font-size:92px}.hero .btn{justify-self:start}
+}
+@media (max-width:359px){.card__ex{hyphens:auto;-webkit-hyphens:auto}.card__ex small{hyphens:manual;-webkit-hyphens:manual}}
+@media (max-width:359px){.card:not(.card--wide){min-height:230px}}
+@media (max-width:429px){.search input::placeholder{font-size:clamp(12.5px,3.55vw,15px);letter-spacing:-.01em}.search input{text-overflow:ellipsis}}
+/* ==== edges end ==== */
 </style>
 </head>
 <body>
@@ -628,6 +661,13 @@ main p,p,b,h2,h3{hyphens:manual;-webkit-hyphens:manual}
   var qo=$('#qOpts');
   if(A&&qo) qo.addEventListener('click',function(){ var ok=$('.ok',qo); if(ok) G.fromTo(ok,{scale:.96},{scale:1,duration:.5,ease:'back.out(3)'}) });
   if(A&&ST&&$('.fin__ic')) G.from('.fin__ic',{y:34,scale:.92,duration:.8,ease:'power3.out',scrollTrigger:{trigger:'.fin__ic',start:'top 88%',once:true}});
+})();
+</script>
+<script data-polish="edges">
+(function(){
+  /* German examples are marked as German, so the browser hyphenates them by German rules */
+  function mark(){ document.querySelectorAll('.card__ex:not([lang])').forEach(function(e){ e.lang = 'de'; var s = e.querySelector('small'); if(s) s.lang = document.documentElement.lang; }); }
+  mark(); if(window.MutationObserver) new MutationObserver(mark).observe(document.body, {childList:true, subtree:true});
 })();
 </script>
 </body>
